@@ -1,0 +1,38 @@
+server:
+  port: 9002
+
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: klozevitz
+    password: ItsMyLife
+  datasource:
+    url: jdbc:postgresql://localhost:6543/1c_test
+    username: klozevitz
+    password: ItsMyLife29101012
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+  mail:
+    host: smtp.yandex.ru
+    port: 465
+    protocol: smtps
+    username: klozevitz.test@yandex.ru
+    password: yrcgacnhfvmvlhvi
+#    password: gnnijvcaadwjfmfp
+
+fileService:
+  service:
+    file_info:
+      url: https://api.telegram.org/bot{token}/getFile?file_id={fileId}
+    file_storage:
+      url: https://api.telegram.org/file/bot{token}/{filePath}
+  token: 7268790759:AAGWm_KF-JJHrK2Y1bW-9bNh3C2FL9A38_g
+
+#mailService:
+#  activationUrl: http://127.0.0.1:9002/activation?id={id}
+#
+#salt: Pdlkfsj4l5k2Y324kjFj23kAlj234sdfkUlk5Padas6898s
+
+debug: true

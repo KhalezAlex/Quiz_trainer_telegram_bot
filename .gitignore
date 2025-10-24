@@ -1,0 +1,3 @@
+/gateway/src/main/resources/application.yml
+/gateway_dispatcher/src/main/resources/application.yml
+/node/src/main/resources/application.yml

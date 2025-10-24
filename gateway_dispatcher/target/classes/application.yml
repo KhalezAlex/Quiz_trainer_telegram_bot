@@ -1,0 +1,20 @@
+server:
+  port: 9001
+
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: klozevitz
+    password: ItsMyLife
+  datasource:
+    url: jdbc:postgresql://localhost:6543/1c_test
+    username: klozevitz
+    password: ItsMyLife29101012
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    enabled: true
+    locations: classpath:/db/migration
+  jpa:
+    show-sql: true
+#debug: true

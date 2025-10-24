@@ -1,0 +1,18 @@
+server:
+  port: 9000
+
+bot:
+  username: Proxodimiec_bot
+  token: 7268790759:AAGWm_KF-JJHrK2Y1bW-9bNh3C2FL9A38_g
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: klozevitz
+    password: ItsMyLife
+  datasource:
+    url: jdbc:postgresql://localhost:6543/1c_test
+    username: klozevitz
+    password: ItsMyLife29101012
+    driver-class-name: org.postgresql.Driver
+#debug: true
